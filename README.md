@@ -1,1 +1,1 @@
-SZN Music Storage
+SZN Files Storage
